@@ -19,13 +19,5 @@ O site apresenta frases em sequência que o usuário pode navegar utilizando bot
 
 Este projeto é totalmente *front-end* e não requer um servidor web para funcionar.
 
-1.  **Clone o Repositório:**
-    ```bash
-    git clone <URL-do-seu-repositorio>
-    ```
-2.  **Acesse o Diretório:**
-    ```bash
-    cd projeto-encontro
-    ```
-3.  **Abra o Arquivo:**
-    Simplesmente clique duas vezes no arquivo `index.html` ou arraste-o para o seu navegador web favorito (Chrome, Firefox, Edge, etc.).
+Abra pelo link https://schukes.github.io/Encontro/
+ou baixo o arquivo index.html e abra no navegador
